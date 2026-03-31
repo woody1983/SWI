@@ -1,6 +1,6 @@
 """
 Gemini-powered SWI AI Agent.
-Uses Google Search grounding to find local news and compute the SWI score.
+Uses gemini-2.5-flash + Google Search grounding to find local news and compute the SWI score.
 """
 import json
 import re
@@ -168,7 +168,7 @@ def run_agent(result_id: int, db: Session) -> None:
         client = genai.Client(api_key=settings.gemini_api_key)
 
         response = client.models.generate_content(
-            model="gemini-2.0-flash",
+            model="gemini-2.5-flash",
             contents=[
                 types.Content(role="user", parts=[
                     types.Part(text=SYSTEM_PROMPT + "\n\n" + user_prompt)
