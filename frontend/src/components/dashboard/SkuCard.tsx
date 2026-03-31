@@ -37,12 +37,12 @@ export function SkuCard({ item }: SkuCardProps) {
 
       <p className="mt-3 text-xs text-gray-600 italic">{item.signal_string}</p>
 
-      <button
-        disabled
-        className="mt-4 rounded-md border border-orange-300 px-3 py-1.5 text-xs text-orange-700 opacity-50 cursor-not-allowed"
+      <a
+        href={`/sku/${item.sku}`}
+        className="mt-4 inline-block rounded-md bg-orange-500 px-3 py-1.5 text-xs font-semibold text-white hover:bg-orange-600"
       >
-        View Details (Phase 2)
-      </button>
+        View AI Analysis →
+      </a>
     </div>
   );
 }

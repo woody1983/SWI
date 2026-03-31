@@ -2,6 +2,7 @@ import { api } from "@/lib/api";
 import { ThresholdConfigForm } from "@/components/admin/ThresholdConfig";
 import { SkuDescEditor } from "@/components/admin/SkuDescEditor";
 import { MockDataReloader } from "@/components/admin/MockDataReloader";
+import { AgentLogViewer } from "@/components/admin/AgentLogViewer";
 
 export const dynamic = "force-dynamic";
 
@@ -40,6 +41,7 @@ export default async function AdminPage() {
       <ThresholdConfigForm initial={config} />
       <SkuDescEditor initialSkus={skus} />
       <MockDataReloader />
+      <AgentLogViewer />
     </main>
   );
 }

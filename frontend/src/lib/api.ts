@@ -1,4 +1,11 @@
-import type { DashboardResponse, SkuItem, ThresholdConfig } from "./types";
+import type {
+  AgentListItem,
+  AgentResult,
+  AgentTriggerResponse,
+  DashboardResponse,
+  SkuItem,
+  ThresholdConfig,
+} from "./types";
 
 const BASE = process.env.NEXT_PUBLIC_API_URL || "http://localhost:8000";
 
@@ -36,4 +43,15 @@ export const api = {
     apiFetch<{ status: string; message: string }>("/api/admin/mock-data/reload", {
       method: "POST",
     }),
+
+  triggerAnalysis: (sku: string) =>
+    apiFetch<AgentTriggerResponse>(`/api/agent/analyze/${sku}`, {
+      method: "POST",
+    }),
+
+  getAgentResult: (sku: string) =>
+    apiFetch<AgentResult>(`/api/agent/result/${sku}`),
+
+  listAgentResults: () =>
+    apiFetch<AgentListItem[]>("/api/agent/results"),
 };

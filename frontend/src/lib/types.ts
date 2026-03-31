@@ -43,3 +43,53 @@ export interface ThresholdConfig {
   recent_days: number;
   baseline_days: number;
 }
+
+export interface NewsEvidence {
+  title: string;
+  url: string;
+  date: string;
+  media: string;
+  key_keywords_matched: string[];
+  summary_excerpt: string;
+  relevance_score: number;
+}
+
+export interface SwiBreakdown {
+  signal_strength: number;
+  news_validation: number;
+  pattern_match: number;
+}
+
+export interface AgentResult {
+  id: number;
+  sku: string;
+  status: "pending" | "running" | "done" | "error";
+  top_signal_state: string | null;
+  signal_summary: string | null;
+  search_queries_used: string[] | null;
+  news_evidence: NewsEvidence[] | null;
+  swi_score: number | null;
+  swi_breakdown: SwiBreakdown | null;
+  wave_potential: string | null;
+  recommendation: string | null;
+  reasoning_chain: string | null;
+  error_message: string | null;
+  created_at: string;
+  updated_at: string;
+}
+
+export interface AgentTriggerResponse {
+  status: string;
+  result_id: number;
+  message: string;
+}
+
+export interface AgentListItem {
+  id: number;
+  sku: string;
+  status: string;
+  swi_score: number | null;
+  top_signal_state: string | null;
+  created_at: string;
+  updated_at: string;
+}
