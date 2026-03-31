@@ -1,0 +1,212 @@
+{
+  "skus": [
+    {
+      "sku": "POT-001",
+      "desc_zh": "有机材质可回收花盆",
+      "desc_en": "Organic Recyclable Plant Pot"
+    },
+    {
+      "sku": "VIN-002",
+      "desc_zh": "不锈钢真空保温杯",
+      "desc_en": "Stainless Steel Vacuum Insulated Tumbler"
+    },
+    {
+      "sku": "GAR-003",
+      "desc_zh": "户外防水园艺手套",
+      "desc_en": "Outdoor Waterproof Gardening Gloves"
+    }
+  ],
+  "shipments": [
+    {
+      "sku": "POT-001",
+      "day": "2024-03-01",
+      "destinations": [
+        {"state": "CA", "qty": 10},
+        {"state": "TX", "qty": 15},
+        {"state": "FL", "qty": 5}
+      ]
+    },
+    {
+      "sku": "POT-001",
+      "day": "2024-03-02",
+      "destinations": [
+        {"state": "CA", "qty": 9},
+        {"state": "TX", "qty": 14},
+        {"state": "FL", "qty": 6}
+      ]
+    },
+    {
+      "sku": "POT-001",
+      "day": "2024-03-03",
+      "destinations": [
+        {"state": "CA", "qty": 11},
+        {"state": "TX", "qty": 13},
+        {"state": "FL", "qty": 5}
+      ]
+    },
+    {
+      "sku": "POT-001",
+      "day": "2024-03-04",
+      "destinations": [
+        {"state": "CA", "qty": 35},
+        {"state": "TX", "qty": 5},
+        {"state": "FL", "qty": 5}
+      ]
+    },
+    {
+      "sku": "POT-001",
+      "day": "2024-03-05",
+      "destinations": [
+        {"state": "CA", "qty": 37},
+        {"state": "TX", "qty": 6},
+        {"state": "FL", "qty": 4}
+      ]
+    },
+    {
+      "sku": "POT-001",
+      "day": "2024-03-06",
+      "destinations": [
+        {"state": "CA", "qty": 38},
+        {"state": "TX", "qty": 5},
+        {"state": "FL", "qty": 5}
+      ]
+    },
+    {
+      "sku": "POT-001",
+      "day": "2024-03-07",
+      "destinations": [
+        {"state": "CA", "qty": 37},
+        {"state": "TX", "qty": 6},
+        {"state": "FL", "qty": 4}
+      ]
+    },
+
+    {
+      "sku": "VIN-002",
+      "day": "2024-03-01",
+      "destinations": [
+        {"state": "TX", "qty": 10},
+        {"state": "CA", "qty": 12},
+        {"state": "FL", "qty": 8}
+      ]
+    },
+    {
+      "sku": "VIN-002",
+      "day": "2024-03-02",
+      "destinations": [
+        {"state": "TX", "qty": 11},
+        {"state": "CA", "qty": 11},
+        {"state": "FL", "qty": 9}
+      ]
+    },
+    {
+      "sku": "VIN-002",
+      "day": "2024-03-03",
+      "destinations": [
+        {"state": "TX", "qty": 9},
+        {"state": "CA", "qty": 13},
+        {"state": "FL", "qty": 7}
+      ]
+    },
+    {
+      "sku": "VIN-002",
+      "day": "2024-03-04",
+      "destinations": [
+        {"state": "TX", "qty": 22},
+        {"state": "CA", "qty": 10},
+        {"state": "FL", "qty": 9}
+      ]
+    },
+    {
+      "sku": "VIN-002",
+      "day": "2024-03-05",
+      "destinations": [
+        {"state": "TX", "qty": 25},
+        {"state": "CA", "qty": 11},
+        {"state": "FL", "qty": 8}
+      ]
+    },
+    {
+      "sku": "VIN-002",
+      "day": "2024-03-06",
+      "destinations": [
+        {"state": "TX", "qty": 24},
+        {"state": "CA", "qty": 10},
+        {"state": "FL", "qty": 10}
+      ]
+    },
+    {
+      "sku": "VIN-002",
+      "day": "2024-03-07",
+      "destinations": [
+        {"state": "TX", "qty": 23},
+        {"state": "CA", "qty": 12},
+        {"state": "FL", "qty": 9}
+      ]
+    },
+
+    {
+      "sku": "GAR-003",
+      "day": "2024-03-01",
+      "destinations": [
+        {"state": "CA", "qty": 20},
+        {"state": "TX", "qty": 18},
+        {"state": "FL", "qty": 15}
+      ]
+    },
+    {
+      "sku": "GAR-003",
+      "day": "2024-03-02",
+      "destinations": [
+        {"state": "CA", "qty": 19},
+        {"state": "TX", "qty": 17},
+        {"state": "FL", "qty": 16}
+      ]
+    },
+    {
+      "sku": "GAR-003",
+      "day": "2024-03-03",
+      "destinations": [
+        {"state": "CA", "qty": 18},
+        {"state": "TX", "qty": 18},
+        {"state": "FL", "qty": 14}
+      ]
+    },
+    {
+      "sku": "GAR-003",
+      "day": "2024-03-04",
+      "destinations": [
+        {"state": "CA", "qty": 15},
+        {"state": "TX", "qty": 14},
+        {"state": "FL", "qty": 12}
+      ]
+    },
+    {
+      "sku": "GAR-003",
+      "day": "2024-03-05",
+      "destinations": [
+        {"state": "CA", "qty": 14},
+        {"state": "TX", "qty": 13},
+        {"state": "FL", "qty": 11}
+      ]
+    },
+    {
+      "sku": "GAR-003",
+      "day": "2024-03-06",
+      "destinations": [
+        {"state": "CA", "qty": 13},
+        {"state": "TX", "qty": 14},
+        {"state": "FL", "qty": 10}
+      ]
+    },
+    {
+      "sku": "GAR-003",
+      "day": "2024-03-07",
+      "destinations": [
+        {"state": "CA", "qty": 12},
+        {"state": "TX", "qty": 13},
+        {"state": "FL", "qty": 11}
+      ]
+    }
+  ]
+}
